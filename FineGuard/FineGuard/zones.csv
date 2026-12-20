@@ -1,0 +1,4 @@
+name,type,latitude,longitude,radius
+Trafalgar Square Zone,test,51.5080,-0.1281,200
+Bank Junction Congestion Zone,congestion,51.5133,-0.0890,300
+Marylebone ULEZ Boundary,ulez,51.5225,-0.1540,400
